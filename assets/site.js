@@ -23,7 +23,7 @@ window.WIM_SITE = {
   donateUrl: "https://www.kominactievoordevoedselbank.nl/fundraisers/warreninmotion",
   liveUrl: "",
   gaId: "G-PW3QDXVHXW", // Google Analytics 4 meet-ID ("G-..."); leeg = geen statistiek en geen cookiemelding
-  routeKm: 1570, // = Math.round(WIM_ROUTE.km) uit assets/route-data.js
+  routeKm: 1576, // officiële afstand (besluit Warren 09-12); GPX in assets/route-data.js meet 1.569,6
   sprintMax: 50,
   // Gezinnen: Voedselbanken Nederland (voedselbankennederland.nl, "Doneer"): €12,50 = boodschappen voor een gezin.
   // Aantal gezinnen = bedrag / 12,50 (afgerond naar beneden). 1 km (€20) = 1,6 gezin; hoofddoel €30.000 = 2.400 gezinnen.

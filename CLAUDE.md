@@ -67,9 +67,9 @@ Statische website voor de fietstocht van Warren: Lucca (IT) → Veenendaal, 15�
 - Opbouw naar bezoeker: Home (`index.html`) is de landingspagina met twee keuzes: "Ik ben een bedrijf → Ik wil
   sponsoren" (`sponsoren/`) en "Ik ben particulier → Ik wil doneren" (`doneren/`, met daarin de eindsprint en het
   diner onder `#eindsprint`). Verder `tussenstand/`, `route/`, `over-warren/`, `contact/`.
-- Menu (van links naar rechts, in leesvolgorde): Over mij · De route · Training · Doneren · Sponsoren · Tussenstand ·
-  Contact, plus taalknop met vlaggetje (🇬🇧 EN op Nederlandse pagina's, 🇳🇱 NL op Engelse; inline SVG in `tools/build.py`).
-  Doneren en Sponsoren staan als groene knop in het menu (`CTA` in `tools/build.py`).
+- Menu (van links naar rechts, in leesvolgorde): De route · Training · Doneren · Sponsoren · Tussenstand · Over mij ·
+  Contact (Over mij tussen Tussenstand en Contact, besluit Warren 09-12), plus taalknop met vlaggetje (🇬🇧 EN op Nederlandse pagina's, 🇳🇱 NL op Engelse; inline SVG in `tools/build.py`).
+  Doneren en Sponsoren staan als koperen knop in het menu (besluit Warren 09-12) (`CTA` in `tools/build.py`).
 - Home: groene band bovenaan (kop "Ruim 1.500 km fietsen voor de voedselbank", twee keuzes: Sponsor kilometers /
   Doneer en rij mee, foto even hoog ernaast), direct daaronder de tussenstand over de volle breedte (wens Warren
   25-10-2026: mensen komen vooral daarvoor), dan kerncijfers; dan de routekaart naast het citaat van
@@ -165,7 +165,7 @@ Afleiden van `data.js`:
 - Echte sponsors: Chiropractie Bennekom, 50 km (km 0–50), 1 dinerplek.
 
 ## Huisstijl (brandbook 2.0)
-- Kleuren: Dennengroen #1E4034, Zand #F2EEE4, Inkt #14201C, Brons #C08A3E (accent, spaarzaam, nooit als vlak of tekstkleur).
+- Kleuren: Dennengroen #1E4034, Zand #F2EEE4, Inkt #14201C, Brons #C08A3E (accent, spaarzaam, nooit als tekstkleur). Uitzondering (besluit Warren 09-12): de actieknoppen Doneren en Sponsoren (menu en knoppen naar die pagina's of naar de doneerpagina) zijn koper (`--koper`) met donkere tekst `--koper-ink` #14281F.
 - Type: Playfair Display (koppen), TeX Gyre Heros / Helvetica (tekst).
 - Toon: praktisch, direct, warm, concreet, nuchter. Niet belerend of schreeuwerig.
 - Monogram nooit natekenen: de SVG-paden in `assets/site.js` (`WIM_MONO`) komen uit het vectorbestand.
@@ -195,7 +195,8 @@ Afleiden van `data.js`:
 - Foto's en video's per week: `media: [{ type: "foto"|"video", src, alt, altEn, cap, capEn, poster }]` in de week;
   bestanden in `assets/training/` (foto's webp, max. 1080 px breed; video mp4 H.264, zonder geluid, max. 15 s en
   ±3 MB, met poster).
-- Geplande taak "Maandagrelease website" (trig_01ThjS8ofPB9WwDjJJJtHnZJ): elke maandag 08:37 (Amsterdam) zet een
+- Geplande taak "Maandagrelease website" (sinds 09-12 opnieuw gemaakt met Strava en deze repo; de oude
+  trig_01ThjS8ofPB9WwDjJJJtHnZJ had geen koppelingen en sloeg week 48 en 49 stil over): elke maandag (Amsterdam) zet een
   nieuwe sessie de afgelopen week(en) uit Strava in `training.js` (met weetjes en weekverhaal), voert de opdrachten uit
   `claude/release-maandag.md` uit en zet alles in één keer live.
 - Weken lopen ma–zo (ISO-week); alleen afgeronde weken. Ritten op lengte sorteren, niet op volgorde.

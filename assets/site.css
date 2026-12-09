@@ -1,18 +1,18 @@
 /* Gedeelde stijl Warren in Motion (brandbook 2.0): kleuren, type, kop, menu en voet. */
 :root{
   --bg:#F2EEE4; --fg:#14201C; --muted:#5B6660; --line:#D9D3C4; --card:#FBF9F4;
-  --groen:#1E4034; --seg1:#1E4034; --seg2:#4A7560; --empty:#AEB7AC; --brons:#C08A3E;
+  --groen:#1E4034; --seg1:#1E4034; --seg2:#4A7560; --empty:#AEB7AC; --brons:#C08A3E; --koper:#C08A3E; --koper-ink:#14281F;
   --land:#E6DFCE; --border:#CFC5AF;
   --display:"Playfair Display","Liberation Serif",Georgia,serif;
   --body:"TeX Gyre Heros","Helvetica Neue",Helvetica,Arial,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#14201C; --fg:#F2EEE4; --muted:#A3AEA6; --line:#2C3A34; --card:#1A2924;
-  --groen:#9CC2AA; --seg1:#9CC2AA; --seg2:#5E8C73; --empty:#4A5C54; --brons:#D09A4C;
+  --groen:#9CC2AA; --seg1:#9CC2AA; --seg2:#5E8C73; --empty:#4A5C54; --brons:#D09A4C; --koper:#D09A4C; --koper-ink:#14281F;
   --land:#1B2B25; --border:#2E403A; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#14201C; --fg:#F2EEE4; --muted:#A3AEA6; --line:#2C3A34; --card:#1A2924;
-  --groen:#9CC2AA; --seg1:#9CC2AA; --seg2:#5E8C73; --empty:#4A5C54; --brons:#D09A4C;
+  --groen:#9CC2AA; --seg1:#9CC2AA; --seg2:#5E8C73; --empty:#4A5C54; --brons:#D09A4C; --koper:#D09A4C; --koper-ink:#14281F;
   --land:#1B2B25; --border:#2E403A; color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -316,3 +316,9 @@ details.fold>:not(summary){margin-top:14px}
 .cform .opt{color:var(--muted);font-weight:400}
 .cf-2{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media (min-width:720px){.cf-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Actieknoppen in koper (besluit Warren 09-12): Doneren en Sponsoren trekken de aandacht. Donkere tekst op koper: contrast 5,1 (licht) en 6,2 (donker). */
+.site-nav ul a.cta,.site-nav ul a.cta[aria-current="page"],
+.btn[href^="/doneren"],.btn[href^="/sponsoren"],.btn[href^="/en/donate"],.btn[href^="/en/sponsor"],.btn[href*="kominactievoordevoedselbank"]{background:var(--koper);color:var(--koper-ink);border-color:var(--koper)}
+.site-nav ul a.cta:hover,.btn[href^="/doneren"]:hover,.btn[href^="/sponsoren"]:hover,.btn[href^="/en/donate"]:hover,.btn[href^="/en/sponsor"]:hover,.btn[href*="kominactievoordevoedselbank"]:hover{background:var(--koper);color:var(--koper-ink);filter:brightness(1.08)}
+.site-nav ul a.cta[aria-current="page"]{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--koper)}
