@@ -199,6 +199,8 @@ Afleiden van `data.js`:
   trig_01ThjS8ofPB9WwDjJJJtHnZJ had geen koppelingen en sloeg week 48 en 49 stil over): elke maandag (Amsterdam) zet een
   nieuwe sessie de afgelopen week(en) uit Strava in `training.js` (met weetjes en weekverhaal), voert de opdrachten uit
   `claude/release-maandag.md` uit en zet alles in één keer live.
+- Ritten die Warren met de hand in Garmin invoert (binnen, zonder hartslag) staan niet in Strava: kijk ook in Garmin
+  (activiteiten van de week, soort indoor_cycling) en neem ze op met zones [0,0,0,0,0] en een opmerking (wens Warren 09-12).
 - Weken lopen ma–zo (ISO-week); alleen afgeronde weken. Ritten op lengte sorteren, niet op volgorde.
 - Alleen weekcijfers delen (intern, niet op de site vermelden): nooit datum, dag of tijdstip per training, geen
   routes, kaarten, GPS of plaatsnamen, geen ruwe hartslagwaarden; ook niet herkenbaar in foto's of video's.
