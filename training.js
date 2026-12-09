@@ -33,8 +33,8 @@ window.WIM_TRAINING = {
     rust: [[2026, 45], [2026, 49], [2027, 5], [2027, 9], [2027, 13]],
   },
   weetjes: {
-    km: ["Bijna 1.500 kilometer: zo'n 95 procent van de route van Lucca naar huis. En bijna tweeënhalf keer van Veenendaal naar Berlijn over de weg.",
-      "Almost 1,500 kilometres: about 95 per cent of the route from Lucca to home. And almost two and a half times the drive from Veenendaal to Berlin."],
+    km: ["Bijna de hele route van Lucca naar huis: nog maar anderhalve kilometer tot 1.576. En twee en een half keer van Veenendaal naar Berlijn over de weg.",
+      "Almost the whole route from Lucca to home: just one and a half kilometres short of 1,576. And two and a half times the drive from Veenendaal to Berlin."],
     trainingen: ["Bijna elke dag een training.", "Almost a training session every day."],
     uren: ["Ruim drieënhalf etmaal: dag en nacht doorgetraind, bijna vier dagen achter elkaar.", "More than three and a half full days: training day and night, almost four days in a row."],
     kcal: ["Goed voor zo'n 175 pannenkoeken. Gezond eten hoort er dus gewoon bij.", "Good for about 175 pancakes. So healthy eating is part of the job."],
@@ -43,16 +43,19 @@ window.WIM_TRAINING = {
   },
   weeks: [
     {
-      week: 49, jaar: 2026, van: "30 november 2026", tot: "6 december 2026", kcal: 2737,
-      ritten: [],
+      week: 49, jaar: 2026, van: "30 november 2026", tot: "6 december 2026", kcal: 2737, // kcal alleen gemeten trainingen; de twee ritten zijn met de hand ingevoerd in Garmin
+      ritten: [
+        { soort: "duur", km: 50.0, min: 102, up: 0, binnen: true, zones: [0, 0, 0, 0, 0] }, // met de hand ingevoerd (Garmin), geen hartslag
+        { soort: "duur", km: 30.0, min: 57, up: 0, binnen: true, zones: [0, 0, 0, 0, 0] }, // met de hand ingevoerd (Garmin), geen hartslag
+      ],
       overig: [{ soort: "hiit", aantal: 2, min: 103 }, { soort: "padel", aantal: 1, min: 74 }, { soort: "walk", aantal: 2, km: 15.5, min: 190 }],
       tekst: [
-        "Een rustweek, zoals gepland in het schema: deze week bleef de fiets aan de kant. Na de drukke week ervoor kregen mijn benen even de tijd om te herstellen.",
-        "Stilzitten deed ik niet: twee HIIT-sessies, één keer padel en twee lange wandelingen van samen ruim 15 kilometer. Volgende week stap ik weer op de fiets.",
+        "Een rustweek, zoals gepland in het schema: minder kilometers, zodat mijn benen konden herstellen van de drukke week ervoor. Op de fiets bleef het bij twee ritten binnen op de trainer, van 50 en 30 kilometer.",
+        "Die twee ritten heb ik met de hand bijgehouden, dus zonder hartslag en zones. Verder deed ik twee HIIT-sessies, speelde ik één keer padel en maakte ik twee lange wandelingen van samen ruim 15 kilometer.",
       ],
       text: [
-        "A rest week, as planned in the schedule: the bike stayed aside this week. After the busy week before, my legs got some time to recover.",
-        "I did not sit still though: two HIIT sessions, padel once and two long walks of more than 15 kilometres together. Next week I am back on the bike.",
+        "A rest week, as planned in the schedule: fewer kilometres, so my legs could recover from the busy week before. On the bike it stayed at two indoor rides on the trainer, of 50 and 30 kilometres.",
+        "I logged those two rides by hand, so without heart rate or zones. On top of that I did two HIIT sessions, played padel once and went on two long walks of more than 15 kilometres together.",
       ],
     },
     {
