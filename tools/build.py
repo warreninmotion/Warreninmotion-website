@@ -30,7 +30,7 @@ PAGES = {
     "meefietsen": ("/meefietsen/", "/en/ride-along/", "Meefietsen", "Ride along"),  # laatste etappe; link vanaf Home, Doneren, De route
     "meefietsen-bedankt": ("/meefietsen/bedankt/", "/en/ride-along/thanks/", "Bedankt", "Thank you"),  # na het formulier (Netlify Forms)
 }
-MENU = ["over-warren", "route", "training", "doneren", "sponsoren", "tussenstand", "contact"]
+MENU = ["route", "training", "doneren", "sponsoren", "tussenstand", "over-warren", "contact"]  # Over mij tussen Tussenstand en Contact (besluit Warren 09-12)
 TXT = {
     "nl": {"skip": "Naar de inhoud", "main": "Hoofdmenu", "pages": "Pagina's", "switch": ("en", "EN", "Read this page in English"),
            "foot": "Lucca → Veenendaal · 15–22 mei 2027<br>Ten bate van Voedselbanken Nederland",

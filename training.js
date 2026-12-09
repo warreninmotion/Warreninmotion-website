@@ -6,7 +6,7 @@
 // km, duur en zones van de training worden dan uit de blokken berekend. Zo gaat het in mei ook: etappes in blokken.
 // weetjes: bij elk totaal een leuk weetje; elke week vernieuwen zodat het bij de nieuwe totalen past.
 window.WIM_TRAINING = {
-  updated: "24 november 2026",
+  updated: "9 december 2026",
   tot: { week: 19, jaar: 2027 }, // de tocht: week 19 van 2027 (15–22 mei)
   // Gepland schema voor de weken die nog komen. CONCEPT (15-10-2026), opgesteld door Claude: nog door Warren bevestigen.
   // km = richtlijn per week [van, tot]; lichtere weken ("rust") krijgen ongeveer 60% daarvan.
@@ -33,15 +33,47 @@ window.WIM_TRAINING = {
     rust: [[2026, 45], [2026, 49], [2027, 5], [2027, 9], [2027, 13]],
   },
   weetjes: {
-    km: ["Al ruim 80 procent van de route van Lucca naar huis. En meer dan twee keer van Veenendaal naar Berlijn over de weg.",
-      "Already more than 80 per cent of the route from Lucca to home. And more than twice the drive from Veenendaal to Berlin."],
+    km: ["Bijna 1.500 kilometer: zo'n 95 procent van de route van Lucca naar huis. En bijna tweeënhalf keer van Veenendaal naar Berlijn over de weg.",
+      "Almost 1,500 kilometres: about 95 per cent of the route from Lucca to home. And almost two and a half times the drive from Veenendaal to Berlin."],
     trainingen: ["Bijna elke dag een training.", "Almost a training session every day."],
-    uren: ["Bijna drie etmalen: drie dagen en nachten achter elkaar doorgetraind.", "Almost three full days: three days and nights of training in a row."],
-    kcal: ["Goed voor zo'n 150 pannenkoeken. Gezond eten hoort er dus gewoon bij.", "Good for about 150 pancakes. So healthy eating is part of the job."],
-    hm: ["Bijna vier keer de Eiffeltoren. Op de Lukmanierpas, 1.915 m hoog, wordt dat een stuk meer.",
-      "Almost four times the Eiffel Tower. On the Lukmanier Pass, 1,915 m high, it will be a lot more."],
+    uren: ["Ruim drieënhalf etmaal: dag en nacht doorgetraind, bijna vier dagen achter elkaar.", "More than three and a half full days: training day and night, almost four days in a row."],
+    kcal: ["Goed voor zo'n 175 pannenkoeken. Gezond eten hoort er dus gewoon bij.", "Good for about 175 pancakes. So healthy eating is part of the job."],
+    hm: ["Precies vier keer de Eiffeltoren. Op de Lukmanierpas, 1.915 m hoog, wordt dat een stuk meer.",
+      "Four times the Eiffel Tower. On the Lukmanier Pass, 1,915 m high, it will be a lot more."],
   },
   weeks: [
+    {
+      week: 49, jaar: 2026, van: "30 november 2026", tot: "6 december 2026", kcal: 2737,
+      ritten: [],
+      overig: [{ soort: "hiit", aantal: 2, min: 103 }, { soort: "padel", aantal: 1, min: 74 }, { soort: "walk", aantal: 2, km: 15.5, min: 190 }],
+      tekst: [
+        "Een rustweek, zoals gepland in het schema: deze week bleef de fiets aan de kant. Na de drukke week ervoor kregen mijn benen even de tijd om te herstellen.",
+        "Stilzitten deed ik niet: twee HIIT-sessies, één keer padel en twee lange wandelingen van samen ruim 15 kilometer. Volgende week stap ik weer op de fiets.",
+      ],
+      text: [
+        "A rest week, as planned in the schedule: the bike stayed aside this week. After the busy week before, my legs got some time to recover.",
+        "I did not sit still though: two HIIT sessions, padel once and two long walks of more than 15 kilometres together. Next week I am back on the bike.",
+      ],
+    },
+    {
+      week: 48, jaar: 2026, van: "23 november 2026", tot: "29 november 2026", kcal: 5082,
+      ritten: [
+        { soort: "duur", km: 60.0, min: 115, up: 0, binnen: true, zones: [2, 98, 0, 0, 0] },
+        { soort: "duur", km: 60.0, min: 113, up: 0, binnen: true, zones: [4, 96, 0, 0, 0] },
+        { soort: "duur", km: 30.9, min: 60, up: 0, binnen: true, zones: [12, 73, 15, 0, 0] },
+        { soort: "tempo", km: 30.0, min: 61, up: 46, binnen: false, zones: [1, 37, 62, 0, 0] },
+        { soort: "duur", km: 30.0, min: 60, up: 0, binnen: true, zones: [6, 90, 4, 0, 0] },
+      ],
+      overig: [{ soort: "hiit", aantal: 1, min: 57 }, { soort: "padel", aantal: 1, min: 63 }],
+      tekst: [
+        "Na de ziekteweek weer volop aan de bak: vijf trainingen op de fiets en 211 kilometer, de beste week tot nu toe. De twee langste ritten waren elk 60 kilometer op de trainer, vrijwel helemaal in zone 2, de duurzone.",
+        "De enige rit buiten, de eerste op mijn nieuwe fiets, was ook de zwaarste: bijna twee derde in zone 3. Daarnaast deed ik één HIIT-sessie en speelde ik één keer padel.",
+      ],
+      text: [
+        "Back to full training after the week I was ill: five sessions on the bike and 211 kilometres, the best week so far. The two longest rides were 60 kilometres each on the trainer, almost entirely in zone 2, the endurance zone.",
+        "The only outdoor ride, the first on my new bike, was also the hardest: almost two thirds in zone 3. On top of that I did one HIIT session and played padel once.",
+      ],
+    },
     {
       week: 47, jaar: 2026, van: "16 november 2026", tot: "22 november 2026", kcal: 2058,
       ritten: [
