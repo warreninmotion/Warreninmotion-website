@@ -6,7 +6,7 @@
 // km, duur en zones van de training worden dan uit de blokken berekend. Zo gaat het in mei ook: etappes in blokken.
 // weetjes: bij elk totaal een leuk weetje; elke week vernieuwen zodat het bij de nieuwe totalen past.
 window.WIM_TRAINING = {
-  updated: "9 december 2026",
+  updated: "14 december 2026",
   tot: { week: 19, jaar: 2027 }, // de tocht: week 19 van 2027 (15–22 mei)
   // Gepland schema voor de weken die nog komen. CONCEPT (15-10-2026), opgesteld door Claude: nog door Warren bevestigen.
   // km = richtlijn per week [van, tot]; lichtere weken ("rust") krijgen ongeveer 60% daarvan.
@@ -33,15 +33,34 @@ window.WIM_TRAINING = {
     rust: [[2026, 45], [2026, 49], [2027, 5], [2027, 9], [2027, 13]],
   },
   weetjes: {
-    km: ["Bijna de hele route van Lucca naar huis: nog maar anderhalve kilometer tot 1.576. En twee en een half keer van Veenendaal naar Berlijn over de weg.",
-      "Almost the whole route from Lucca to home: just one and a half kilometres short of 1,576. And two and a half times the drive from Veenendaal to Berlin."],
+    km: ["Meer dan de hele route van Lucca naar Veenendaal: die is 1.570 km, en daar zit nu bijna 250 km bovenop. Ook bijna drie keer van Veenendaal naar Berlijn over de weg.",
+      "More than the whole route from Lucca to Veenendaal: that is 1,570 km, and I am now almost 250 km past it. Also almost three times the drive from Veenendaal to Berlin."],
     trainingen: ["Bijna elke dag een training.", "Almost a training session every day."],
-    uren: ["Ruim drieënhalf etmaal: dag en nacht doorgetraind, bijna vier dagen achter elkaar.", "More than three and a half full days: training day and night, almost four days in a row."],
-    kcal: ["Goed voor zo'n 175 pannenkoeken. Gezond eten hoort er dus gewoon bij.", "Good for about 175 pancakes. So healthy eating is part of the job."],
+    uren: ["Ruim vier etmalen: dag en nacht doorgetraind, meer dan vier dagen achter elkaar.", "More than four full days: training day and night, over four days in a row."],
+    kcal: ["Goed voor bijna 200 pannenkoeken. Gezond eten hoort er dus gewoon bij.", "Good for almost 200 pancakes. So healthy eating is part of the job."],
     hm: ["Precies vier keer de Eiffeltoren. Op de Lukmanierpas, 1.915 m hoog, wordt dat een stuk meer.",
       "Four times the Eiffel Tower. On the Lukmanier Pass, 1,915 m high, it will be a lot more."],
   },
   weeks: [
+    {
+      week: 50, jaar: 2026, van: "7 december 2026", tot: "13 december 2026", kcal: 6179,
+      ritten: [
+        { soort: "duur", km: 60.0, min: 121, up: 0, binnen: true, zones: [10, 90, 0, 0, 0] },
+        { soort: "tempo", km: 50.0, min: 96, up: 0, binnen: true, zones: [4, 67, 29, 0, 0] },
+        { soort: "duur", km: 50.0, min: 98, up: 0, binnen: true, zones: [8, 84, 8, 0, 0] },
+        { soort: "duur", km: 50.0, min: 96, up: 0, binnen: true, zones: [3, 84, 13, 0, 0] },
+        { soort: "herstel", km: 35.0, min: 73, up: 0, binnen: true, zones: [44, 56, 0, 0, 0] },
+      ],
+      overig: [{ soort: "hiit", aantal: 1, min: 65 }],
+      tekst: [
+        "Na de lichtere week weer vol aan de slag: vijf ritten op de trainer en 245 kilometer, een van mijn sterkste weken tot nu toe. De langste rit was 60 kilometer, vrijwel helemaal in zone 2, de duurzone.",
+        "Eén rit van 50 kilometer was steviger, met bijna een derde in zone 3. Ik sloot de week af met 35 kilometer om de benen los te fietsen en deed daarnaast één HIIT-sessie. Mooi moment: sinds de start van mijn training heb ik nu meer gefietst dan de hele route van Lucca naar Veenendaal.",
+      ],
+      text: [
+        "After the lighter week, back to full training: five rides on the trainer and 245 kilometres, one of my strongest weeks so far. The longest ride was 60 kilometres, almost entirely in zone 2, the endurance zone.",
+        "One 50-kilometre ride was harder, with almost a third in zone 3. I finished the week with 35 kilometres to loosen up my legs and also did one HIIT session. A nice moment: since I started training, I have now ridden further than the whole route from Lucca to Veenendaal.",
+      ],
+    },
     {
       week: 49, jaar: 2026, van: "30 november 2026", tot: "6 december 2026", kcal: 2737, // kcal alleen gemeten trainingen; de twee ritten zijn met de hand ingevoerd in Garmin
       ritten: [
