@@ -6,7 +6,7 @@
 // km, duur en zones van de training worden dan uit de blokken berekend. Zo gaat het in mei ook: etappes in blokken.
 // weetjes: bij elk totaal een leuk weetje; elke week vernieuwen zodat het bij de nieuwe totalen past.
 window.WIM_TRAINING = {
-  updated: "14 december 2026",
+  updated: "23 december 2026",
   tot: { week: 19, jaar: 2027 }, // de tocht: week 19 van 2027 (15–22 mei)
   // Gepland schema voor de weken die nog komen. CONCEPT (15-10-2026), opgesteld door Claude: nog door Warren bevestigen.
   // km = richtlijn per week [van, tot]; lichtere weken ("rust") krijgen ongeveer 60% daarvan.
@@ -33,15 +33,35 @@ window.WIM_TRAINING = {
     rust: [[2026, 45], [2026, 49], [2027, 5], [2027, 9], [2027, 13]],
   },
   weetjes: {
-    km: ["Meer dan de hele route van Lucca naar Veenendaal: die is 1.570 km, en daar zit nu bijna 250 km bovenop. Ook bijna drie keer van Veenendaal naar Berlijn over de weg.",
-      "More than the whole route from Lucca to Veenendaal: that is 1,570 km, and I am now almost 250 km past it. Also almost three times the drive from Veenendaal to Berlin."],
+    km: ["Meer dan de hele route van Lucca naar Veenendaal: die is 1.570 km, en daar zit nu ruim 500 km bovenop. Ook ruim drie keer van Veenendaal naar Berlijn over de weg.",
+      "More than the whole route from Lucca to Veenendaal: that is 1,570 km, and I am now more than 500 km past it. Also more than three times the drive from Veenendaal to Berlin."],
     trainingen: ["Bijna elke dag een training.", "Almost a training session every day."],
-    uren: ["Ruim vier etmalen: dag en nacht doorgetraind, meer dan vier dagen achter elkaar.", "More than four full days: training day and night, over four days in a row."],
-    kcal: ["Goed voor bijna 200 pannenkoeken. Gezond eten hoort er dus gewoon bij.", "Good for almost 200 pancakes. So healthy eating is part of the job."],
+    uren: ["Ruim vierenhalf etmaal: dag en nacht doorgetraind, meer dan vier dagen achter elkaar.", "More than four and a half full days: training day and night, over four days in a row."],
+    kcal: ["Goed voor ruim 200 pannenkoeken. Gezond eten hoort er dus gewoon bij.", "Good for more than 200 pancakes. So healthy eating is part of the job."],
     hm: ["Precies vier keer de Eiffeltoren. Op de Lukmanierpas, 1.915 m hoog, wordt dat een stuk meer.",
       "Four times the Eiffel Tower. On the Lukmanier Pass, 1,915 m high, it will be a lot more."],
   },
   weeks: [
+    {
+      week: 51, jaar: 2026, van: "14 december 2026", tot: "20 december 2026", kcal: 7011,
+      ritten: [
+        { soort: "tempo", km: 80.0, min: 152, up: 0, binnen: true, zones: [1, 23, 70, 6, 0] },
+        { soort: "duur", km: 60.0, min: 117, up: 0, binnen: true, zones: [3, 97, 0, 0, 0] },
+        { soort: "duur", km: 42.5, min: 90, up: 0, binnen: true, zones: [29, 71, 0, 0, 0] },
+        { soort: "duur", km: 29.6, min: 60, up: 0, binnen: true, zones: [25, 75, 0, 0, 0] },
+        { soort: "duur", km: 20.8, min: 45, up: 0, binnen: true, zones: [3, 97, 0, 0, 0] },
+        { soort: "herstel", km: 20.1, min: 45, up: 0, binnen: true, zones: [68, 32, 0, 0, 0] },
+      ],
+      overig: [{ soort: "hiit", aantal: 2, min: 176 }],
+      tekst: [
+        "Een volle week: zes ritten op de trainer en 253 kilometer, bijna evenveel als in mijn grootste week tot nu toe. De uitschieter was een rit van 80 kilometer, mijn langste aan één stuk sinds de lancering. Die was ook de zwaarste, met 70% in zone 3.",
+        "De tweede lange rit was 60 kilometer, vrijwel helemaal in zone 2, de duurzone. De andere vier ritten waren korter en lichter. Daarnaast deed ik twee HIIT-sessies, samen bijna drie uur.",
+      ],
+      text: [
+        "A full week: six rides on the trainer and 253 kilometres, almost as much as my biggest week so far. The highlight was an 80-kilometre ride, my longest in one go since the launch. It was also the hardest, with 70% in zone 3.",
+        "The second long ride was 60 kilometres, almost entirely in zone 2, the endurance zone. The other four rides were shorter and lighter. On top of that I did two HIIT sessions, almost three hours together.",
+      ],
+    },
     {
       week: 50, jaar: 2026, van: "7 december 2026", tot: "13 december 2026", kcal: 6179,
       ritten: [
