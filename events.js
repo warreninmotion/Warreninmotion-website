@@ -15,7 +15,7 @@ window.WIM_EVENTS = [
       "A month before the ride, I drive back to the Netherlands and on the way ride the toughest climb of the route: more than 15 km up to the Lukmanier Pass (1,915 m)."] },
   { datum: "2027-05-15", tot: "2027-05-22", soort: ["De tocht", "The ride"],
     titel: ["Lucca → Veenendaal", "Lucca → Veenendaal"], plek: ["Start op de Piazza dell'Anfiteatro, Lucca", "Start at the Piazza dell'Anfiteatro, Lucca"],
-    tekst: ["Acht dagen, zeven landen, 1.576 km. Volg me live, kilometer voor kilometer.", "Eight days, seven countries, 1,576 km. Follow me live, kilometre by kilometre."],
+    tekst: ["Acht dagen, zeven landen, 1.570 km. Volg me live, kilometer voor kilometer.", "Eight days, seven countries, 1,570 km. Follow me live, kilometre by kilometre."],
     link: "/route/" },
   { datum: "2027-05-22", soort: ["Meefietsen", "Ride along"],
     titel: ["Eindsprint en diner", "Final sprint and dinner"], plek: ["Den Bosch → Veenendaal", "Den Bosch → Veenendaal"],

@@ -11,7 +11,7 @@ Regels:
 - Netlify-credits: 300 per cyclus, vernieuwing op de 15e. Eerste maandagrelease: **16 november 2026**
   (de credits van de cyclus tot 13 november zijn op).
 
-## Open opdrachten (volgende release: maandag 21 december 2026)
+## Open opdrachten (volgende release: maandag 28 december 2026)
 
 1. **Meefietsen: alleen nog de testinzending.** De pagina staat al live (zie Gedaan, 23-11): de branch
    `claude/meefietsen-diner` NIET opnieuw mergen. Wat rest: één testinzending per taal in Netlify Forms
@@ -25,6 +25,12 @@ Regels:
 ## Gedaan
 
 (De geplande taak zet hier per release de datum en wat er live ging.)
+
+- **23-12-2026** (handmatig door Hendricus, op verzoek van Warren: de release van ma 21-12 faalde op de verbruikslimiet):
+  - Training: week 51 (14 t/m 20 december) uit Strava, gecontroleerd in Garmin: 6 ritten op de trainer, 253,0 km, 2× HIIT,
+    7.011 kcal; geen handmatige Garmin-ritten. Totaal nu 2.072,5 km, 76 trainingen, 110,1 uur, 64.142 kcal, 1.321 hm;
+    weetjes km, uren en kcal vernieuwd.
+  - Routelengte overal 1.570 km (besluit Warren 18-12; stond nog op 1.576).
 
 - **14-12-2026** (geplande taak Maandagrelease):
   - Training: week 50 (7 t/m 13 december) uit Strava: 5 ritten op de trainer, 245,0 km, 1× HIIT, 6.179 kcal; geen
