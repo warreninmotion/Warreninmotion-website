@@ -47,7 +47,7 @@ window.WIM_TRAINING = {
       ritten: [
         { soort: "duur", km: 50.0, min: 95, up: 0, binnen: true, zones: [8, 90, 2, 0, 0] },
         { soort: "duur", km: 40.0, min: 82, up: 0, binnen: true, zones: [29, 71, 0, 0, 0] },
-        { soort: "duur", km: 30.0, min: 62, up: 0, binnen: false, zones: [0, 0, 0, 0, 0] }, // met de hand ingevoerd (Strava), geen hartslag
+        { soort: "duur", km: 30.0, min: 62, up: 0, binnen: true, zones: [0, 0, 0, 0, 0] }, // met de hand ingevoerd (Strava), geen hartslag; binnenrit (Warren 28-12)
       ],
       overig: [{ soort: "hiit", aantal: 1, min: 46 }],
       tekst: [
