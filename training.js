@@ -6,7 +6,7 @@
 // km, duur en zones van de training worden dan uit de blokken berekend. Zo gaat het in mei ook: etappes in blokken.
 // weetjes: bij elk totaal een leuk weetje; elke week vernieuwen zodat het bij de nieuwe totalen past.
 window.WIM_TRAINING = {
-  updated: "23 december 2026",
+  updated: "28 december 2026",
   tot: { week: 19, jaar: 2027 }, // de tocht: week 19 van 2027 (15–22 mei)
   // Gepland schema voor de weken die nog komen. CONCEPT (15-10-2026), opgesteld door Claude: nog door Warren bevestigen.
   // km = richtlijn per week [van, tot]; lichtere weken ("rust") krijgen ongeveer 60% daarvan.
@@ -33,8 +33,8 @@ window.WIM_TRAINING = {
     rust: [[2026, 45], [2026, 49], [2027, 5], [2027, 9], [2027, 13]],
   },
   weetjes: {
-    km: ["Meer dan de hele route van Lucca naar Veenendaal: die is 1.570 km, en daar zit nu ruim 500 km bovenop. Ook ruim drie keer van Veenendaal naar Berlijn over de weg.",
-      "More than the whole route from Lucca to Veenendaal: that is 1,570 km, and I am now more than 500 km past it. Also more than three times the drive from Veenendaal to Berlin."],
+    km: ["Meer dan de hele route van Lucca naar Veenendaal: die is 1.570 km, en daar zit nu ruim 600 km bovenop. Ook ruim drie keer van Veenendaal naar Berlijn over de weg.",
+      "More than the whole route from Lucca to Veenendaal: that is 1,570 km, and I am now more than 600 km past it. Also more than three times the drive from Veenendaal to Berlin."],
     trainingen: ["Bijna elke dag een training.", "Almost a training session every day."],
     uren: ["Ruim vierenhalf etmaal: dag en nacht doorgetraind, meer dan vier dagen achter elkaar.", "More than four and a half full days: training day and night, over four days in a row."],
     kcal: ["Goed voor ruim 200 pannenkoeken. Gezond eten hoort er dus gewoon bij.", "Good for more than 200 pancakes. So healthy eating is part of the job."],
@@ -42,6 +42,23 @@ window.WIM_TRAINING = {
       "Four times the Eiffel Tower. On the Lukmanier Pass, 1,915 m high, it will be a lot more."],
   },
   weeks: [
+    {
+      week: 52, jaar: 2026, van: "21 december 2026", tot: "27 december 2026", kcal: 2609, // kcal alleen gemeten trainingen; de rit van 30 km is met de hand ingevoerd
+      ritten: [
+        { soort: "duur", km: 50.0, min: 95, up: 0, binnen: true, zones: [8, 90, 2, 0, 0] },
+        { soort: "duur", km: 40.0, min: 82, up: 0, binnen: true, zones: [29, 71, 0, 0, 0] },
+        { soort: "duur", km: 30.0, min: 62, up: 0, binnen: false, zones: [0, 0, 0, 0, 0] }, // met de hand ingevoerd (Strava), geen hartslag
+      ],
+      overig: [{ soort: "hiit", aantal: 1, min: 46 }],
+      tekst: [
+        "Kerstweek, en ook dan train ik door: drie ritten en 120 kilometer, precies binnen het schema voor de feestdagen. De langste rit was 50 kilometer op de trainer, vrijwel helemaal in zone 2, de duurzone.",
+        "De rit van 40 kilometer reed ik met een lagere hartslag, ruim een kwart in zone 1. De rit van 30 kilometer heb ik met de hand bijgehouden, dus zonder hartslag en zones. Daarnaast deed ik één HIIT-sessie.",
+      ],
+      text: [
+        "Christmas week, and I keep training through it: three rides and 120 kilometres, right within the schedule for the holidays. The longest ride was 50 kilometres on the trainer, almost entirely in zone 2, the endurance zone.",
+        "I rode the 40-kilometre ride at a lower heart rate, more than a quarter in zone 1. I logged the 30-kilometre ride by hand, so without heart rate and zones. On top of that I did one HIIT session.",
+      ],
+    },
     {
       week: 51, jaar: 2026, van: "14 december 2026", tot: "20 december 2026", kcal: 7011,
       ritten: [
